@@ -1,0 +1,655 @@
+# SPICE BAZAAR
+### *Where Every Spice Tells a Story*
+
+**Document Version:** 1.0
+**Prepared For:** AI Restaurant Chatbot (Internal Knowledge Base)
+**Document Type:** Official Internal Documentation
+**Classification:** Restaurant Reference Manual
+
+---
+
+## 1. About Spice Bazaar
+
+### 1.1 Restaurant Overview
+
+Spice Bazaar is a full-service, multi-cuisine restaurant specializing in authentic South Asian barbecue, traditional karahi and handi preparations, aromatic biryanis, and a curated selection of Chinese, Continental, and fast-food favorites. Designed to serve families, professionals, and large gatherings alike, Spice Bazaar operates across three dedicated dining zones and offers both dine-in and delivery services throughout the week. The restaurant is built around a central open-flame grilling station visible to guests, allowing diners to witness the preparation of signature BBQ items while enjoying the ambient aroma of charcoal-roasted spices.
+
+The restaurant occupies a two-story building with a rooftop outdoor section, a ground-floor indoor hall, and a dedicated family and kids area on the mezzanine level. Spice Bazaar's kitchen operates on a hybrid model, combining traditional tandoor and charcoal grilling methods with modern culinary equipment to maintain consistency, hygiene, and speed of service without compromising authentic flavor profiles.
+
+### 1.2 History
+
+Spice Bazaar was founded with the intention of reviving traditional bazaar-style street food culture within a structured, hygienic, and family-friendly restaurant environment. The founding team spent over a year traveling through regional spice markets, documenting recipes passed down through generations of home cooks and street vendors. Rather than opening a conventional restaurant, the founders envisioned a space that would feel like walking through a lively spice market, where the sounds of sizzling grills and the fragrance of freshly ground spices greet every visitor at the entrance.
+
+The first branch began as a modest sixteen-table establishment focused exclusively on BBQ and karahi dishes. Word of mouth around the quality of the meat marination process and the consistency of the karahi masala led to rapid growth in customer footfall within the first several months of operation. This early success allowed the founders to expand the menu to include biryani, handi, and eventually Chinese and Continental sections, transforming Spice Bazaar from a neighborhood grill house into a comprehensive multi-cuisine dining destination.
+
+### 1.3 Brand Story
+
+The name "Spice Bazaar" was chosen to reflect the restaurant's core identity: a marketplace of flavors where every dish represents a different corner of regional culinary tradition. The brand identity draws visual and thematic inspiration from traditional open-air bazaars, incorporating warm lighting, wooden lattice partitions, hanging spice displays, and hand-painted signage throughout the dining areas. Every element of the restaurant's interior design is intended to transport guests into an immersive marketplace experience rather than a standard restaurant setting.
+
+Spice Bazaar's branding emphasizes transparency in food preparation. The open kitchen concept is not simply a design choice but a deliberate brand statement communicating confidence in the cleanliness and quality of food handling practices. This transparency has become a defining characteristic that differentiates Spice Bazaar from competitors in the same market segment.
+
+### 1.4 Mission
+
+Spice Bazaar's mission is to deliver an authentic, high-quality multi-cuisine dining experience that honors traditional recipes while maintaining rigorous standards of hygiene, consistency, and customer service. The restaurant is committed to sourcing fresh ingredients daily, training staff to uphold both culinary craftsmanship and hospitality excellence, and creating a dining environment that welcomes families, individuals, and large groups equally.
+
+### 1.5 Vision
+
+Spice Bazaar aims to become the leading multi-cuisine restaurant brand recognized for combining traditional bazaar-style hospitality with modern dining infrastructure. The long-term vision includes expanding into multiple cities while preserving the authenticity, flavor consistency, and community-oriented atmosphere that defines the original branch.
+
+### 1.6 Core Values
+
+- **Authenticity** — Preserving traditional recipes and cooking techniques passed down through generations.
+- **Transparency** — Maintaining an open kitchen policy so customers can observe food preparation firsthand.
+- **Hospitality** — Treating every guest, whether a solo diner or a party of fifty, with equal warmth and attentiveness.
+- **Consistency** — Ensuring that every dish tastes the same whether ordered today or a year from now.
+- **Cleanliness** — Upholding strict hygiene protocols across all food handling and dining areas.
+- **Community** — Supporting local farmers, spice vendors, and suppliers to strengthen the regional food economy.
+
+---
+
+## 2. Restaurant Facilities
+
+### 2.1 Indoor Dining
+
+The indoor dining hall accommodates up to 120 guests across a mix of two-seater, four-seater, and eight-seater tables. The hall features climate-controlled seating, ambient warm lighting, and traditional bazaar-inspired decor including hanging lanterns and carved wooden partitions. A dedicated section near the open kitchen allows guests to view live grilling and tandoor preparation.
+
+### 2.2 Outdoor Dining
+
+The rooftop outdoor section offers seating for approximately 60 guests and is designed for evening dining with string lighting, heat lamps for cooler months, and a partial canopy for rain protection. This area is popular for casual gatherings, small celebrations, and guests who prefer open-air dining with a skyline view.
+
+### 2.3 Family Hall
+
+A separate, semi-private family hall accommodates up to 40 guests and is reserved primarily for families and groups seeking a quieter, more enclosed dining environment away from the main hall's activity. The family hall includes curtained partitions for additional privacy and is frequently used for small private celebrations.
+
+### 2.4 Kids Area
+
+Located adjacent to the family hall, the kids area includes a supervised soft-play zone, coloring tables, and child-friendly seating. This area is staffed during peak hours by a dedicated attendant to ensure child safety while parents dine nearby.
+
+### 2.5 Prayer Area
+
+Spice Bazaar maintains a dedicated prayer area on the ground floor, equipped with clean prayer mats, ablution facilities, and separate sections for men and women. The prayer area is accessible to both dine-in guests and walk-in visitors free of charge.
+
+### 2.6 Parking
+
+The restaurant provides on-site parking for up to 45 vehicles, including designated spaces near the entrance for elderly guests and guests with disabilities. Valet parking service is available during peak evening hours and on weekends.
+
+### 2.7 Accessibility
+
+All dining areas are wheelchair accessible via ramps, and the restaurant features an elevator connecting the ground floor to the mezzanine family hall and kids area. Accessible restrooms are available on both floors, and staff are trained to assist guests with mobility needs upon request.
+
+### 2.8 Wi-Fi
+
+Complimentary high-speed Wi-Fi is available throughout the restaurant for all dine-in guests. Network credentials are provided on table cards and can also be requested from serving staff.
+
+### 2.9 Payment Methods
+
+Spice Bazaar accepts a wide range of payment options, including cash, all major debit and credit cards, mobile wallet payments, and QR-code based digital payment systems. Contactless payment terminals are available at every billing counter, and split-bill requests are accommodated for group dining.
+
+---
+
+## 3. Complete Restaurant Menu
+
+### 3.1 BBQ
+
+**Seekh Kebab**
+- Description: Hand-minced beef skewers infused with ground spices and grilled over charcoal until charred and juicy.
+- Ingredients: Minced beef, green chili, garlic paste, ginger paste, roasted cumin, garam masala, fresh coriander.
+- Spice Level: Medium
+- Serving Size: 4 pieces per plate
+- Suggested Pairing: Mint yogurt chutney and naan
+
+**Chicken Malai Boti**
+- Description: Boneless chicken chunks marinated in a creamy, mildly spiced yogurt-cheese marinade, grilled to a tender finish.
+- Ingredients: Boneless chicken, cream, processed cheese, yogurt, white pepper, garlic paste.
+- Spice Level: Mild
+- Serving Size: 6 pieces per plate
+- Suggested Pairing: Garlic naan and mint raita
+
+**Mutton Chops**
+- Description: Thick-cut mutton chops marinated overnight in a blend of papaya paste and traditional spices, char-grilled to lock in juices.
+- Ingredients: Mutton chops, raw papaya paste, red chili powder, black pepper, mustard oil.
+- Spice Level: Hot
+- Serving Size: 4 chops per plate
+- Suggested Pairing: Grilled vegetables and lemon wedges
+
+**Beef Tikka**
+- Description: Bone-in beef cubes marinated in a smoky spice rub and cooked over open flame for a deeply charred exterior.
+- Ingredients: Beef cubes, tikka masala blend, yogurt, mustard oil, dried fenugreek.
+- Spice Level: Hot
+- Serving Size: 5 pieces per plate
+- Suggested Pairing: Sliced onions and tamarind chutney
+
+**Grilled Fish Tikka**
+- Description: Fresh fish fillets coated in a tangy spice marinade and grilled until flaky and lightly charred.
+- Ingredients: White fish fillet, carom seeds, gram flour, lemon juice, chili powder.
+- Spice Level: Medium
+- Serving Size: 3 fillets per plate
+- Suggested Pairing: Lemon rice and cucumber salad
+
+### 3.2 Karahi
+
+**Chicken Karahi**
+- Description: A wok-cooked tomato-based chicken dish finished with fresh ginger, green chili, and a splash of cream for richness.
+- Ingredients: Chicken, tomatoes, ginger, green chili, coriander, black pepper, cream (optional).
+- Spice Level: Medium to Hot (adjustable)
+- Serving Size: Serves 2–3 people
+- Suggested Pairing: Tandoori roti or steamed rice
+
+**Mutton Karahi**
+- Description: Slow-cooked mutton pieces simmered in a thick tomato-onion gravy until the meat becomes fork-tender.
+- Ingredients: Mutton, tomatoes, onions, garlic, whole spices, yogurt.
+- Spice Level: Hot
+- Serving Size: Serves 3–4 people
+- Suggested Pairing: Naan and sliced onions
+
+**Karahi Gosht Special**
+- Description: A premium version of mutton karahi enriched with extra ghee, fresh green chilies, and a garnish of julienned ginger.
+- Ingredients: Mutton, ghee, tomatoes, green chili, ginger, garam masala.
+- Spice Level: Hot
+- Serving Size: Serves 4 people
+- Suggested Pairing: Kulcha and mint chutney
+
+### 3.3 Handi
+
+**Chicken Handi**
+- Description: A creamy, slow-simmered chicken dish cooked in a traditional clay pot, finished with cashew paste and light cream.
+- Ingredients: Chicken, cashew paste, cream, yogurt, whole spices, butter.
+- Spice Level: Mild
+- Serving Size: Serves 2–3 people
+- Suggested Pairing: Butter naan
+
+**Mutton Handi**
+- Description: Rich, slow-cooked mutton curry with a velvety gravy achieved through extended simmering in a sealed clay handi.
+- Ingredients: Mutton, yogurt, browned onions, whole spices, cream.
+- Spice Level: Medium
+- Serving Size: Serves 3–4 people
+- Suggested Pairing: Sheermal or plain rice
+
+**Dal Handi**
+- Description: A hearty lentil preparation slow-cooked with tempered cumin, garlic, and dried red chilies for a smoky finish.
+- Ingredients: Mixed lentils, cumin, garlic, dried red chili, ghee, coriander.
+- Spice Level: Mild
+- Serving Size: Serves 2–3 people
+- Suggested Pairing: Steamed basmati rice
+
+### 3.4 Biryani
+
+**Chicken Biryani**
+- Description: Fragrant basmati rice layered with spiced chicken, caramelized onions, and saffron, slow-cooked using the dum method.
+- Ingredients: Basmati rice, chicken, yogurt, fried onions, saffron, whole spices.
+- Spice Level: Medium
+- Serving Size: Single or family portion available
+- Suggested Pairing: Raita and boiled egg
+
+**Mutton Biryani**
+- Description: A richer biryani variant featuring tender mutton pieces layered with aromatic rice and a blend of whole garam masala.
+- Ingredients: Basmati rice, mutton, yogurt, fried onions, whole spices, mint leaves.
+- Spice Level: Hot
+- Serving Size: Single or family portion available
+- Suggested Pairing: Salan and salad
+
+**Vegetable Biryani**
+- Description: A flavorful medley of seasonal vegetables layered with fragrant rice, offering a lighter alternative to meat-based biryanis.
+- Ingredients: Basmati rice, mixed vegetables, yogurt, fried onions, whole spices.
+- Spice Level: Mild
+- Serving Size: Single or family portion available
+- Suggested Pairing: Raita and papadum
+
+### 3.5 Chinese
+
+**Chicken Manchurian**
+- Description: Crispy fried chicken pieces tossed in a tangy, garlic-forward soy-based sauce with bell peppers and spring onions.
+- Ingredients: Chicken, soy sauce, garlic, ginger, bell peppers, cornstarch.
+- Spice Level: Medium
+- Serving Size: Serves 2 people
+- Suggested Pairing: Vegetable fried rice
+
+**Chili Chicken**
+- Description: Batter-fried chicken stir-fried with onions, capsicum, and a spicy chili-soy glaze.
+- Ingredients: Chicken, soy sauce, chili sauce, capsicum, onions, garlic.
+- Spice Level: Hot
+- Serving Size: Serves 2 people
+- Suggested Pairing: Steamed noodles
+
+**Vegetable Chowmein**
+- Description: Stir-fried noodles tossed with julienned vegetables and a light soy-sesame seasoning.
+- Ingredients: Noodles, cabbage, carrots, bell peppers, soy sauce, sesame oil.
+- Spice Level: Mild
+- Serving Size: Serves 1–2 people
+- Suggested Pairing: Chili garlic sauce on the side
+
+### 3.6 Continental
+
+**Grilled Chicken Steak**
+- Description: A pan-seared chicken breast served with sautéed vegetables and a peppercorn cream sauce.
+- Ingredients: Chicken breast, black pepper, cream, garlic, mixed vegetables.
+- Spice Level: Mild
+- Serving Size: Individual portion
+- Suggested Pairing: Mashed potatoes
+
+**Beef Steak with Mushroom Sauce**
+- Description: Tender grilled beef steak topped with a savory mushroom cream sauce, served alongside roasted vegetables.
+- Ingredients: Beef tenderloin, mushrooms, cream, butter, garlic.
+- Spice Level: Mild
+- Serving Size: Individual portion
+- Suggested Pairing: Garlic bread
+
+**Chicken Alfredo Pasta**
+- Description: Creamy pasta tossed with grilled chicken strips in a rich parmesan-based Alfredo sauce.
+- Ingredients: Penne pasta, chicken, cream, parmesan cheese, garlic, butter.
+- Spice Level: Mild
+- Serving Size: Serves 1–2 people
+- Suggested Pairing: Garlic breadsticks
+
+### 3.7 Fast Food
+
+**Crispy Fried Chicken**
+- Description: Marinated chicken pieces coated in a seasoned crispy batter and deep-fried to golden perfection.
+- Ingredients: Chicken, flour, cornflake crumbs, paprika, garlic powder.
+- Spice Level: Medium
+- Serving Size: 4 pieces per plate
+- Suggested Pairing: Fries and coleslaw
+
+**Chicken Nuggets**
+- Description: Bite-sized breaded chicken pieces, fried until crisp and golden.
+- Ingredients: Chicken breast, breadcrumbs, egg wash, seasoning blend.
+- Spice Level: Mild
+- Serving Size: 8 pieces per plate
+- Suggested Pairing: Ketchup and mustard dip
+
+**Loaded Fries**
+- Description: Crispy fries topped with melted cheese, seasoned ground beef, and a drizzle of spicy mayo.
+- Ingredients: Potatoes, cheese, ground beef, spicy mayo, jalapeños.
+- Spice Level: Medium
+- Serving Size: Sharing portion
+- Suggested Pairing: Cold beverage
+
+### 3.8 Pizza
+
+**Chicken Tikka Pizza**
+- Description: A fusion pizza topped with spiced chicken tikka pieces, onions, and bell peppers on a tandoori-flavored base sauce.
+- Ingredients: Pizza dough, mozzarella, chicken tikka, onions, bell peppers, tandoori sauce.
+- Spice Level: Medium
+- Serving Size: Small, Medium, Large
+- Suggested Pairing: Garlic dip
+
+**Beef Pepperoni Pizza**
+- Description: A classic pizza layered with beef pepperoni slices and a rich tomato-basil sauce.
+- Ingredients: Pizza dough, mozzarella, beef pepperoni, tomato sauce, oregano.
+- Spice Level: Mild
+- Serving Size: Small, Medium, Large
+- Suggested Pairing: Chili flakes on the side
+
+**Vegetable Supreme Pizza**
+- Description: A loaded vegetarian pizza topped with mushrooms, olives, bell peppers, corn, and onions.
+- Ingredients: Pizza dough, mozzarella, mushrooms, olives, bell peppers, corn, onions.
+- Spice Level: Mild
+- Serving Size: Small, Medium, Large
+- Suggested Pairing: Garlic dip
+
+### 3.9 Burgers
+
+**Zinger Burger**
+- Description: A crispy fried chicken fillet burger layered with lettuce, mayo, and pickles in a toasted sesame bun.
+- Ingredients: Chicken fillet, lettuce, mayo, pickles, sesame bun.
+- Spice Level: Medium
+- Serving Size: Individual portion
+- Suggested Pairing: French fries
+
+**Beef Smash Burger**
+- Description: A double-patty smashed beef burger with melted cheddar, caramelized onions, and house sauce.
+- Ingredients: Beef patty, cheddar cheese, onions, house sauce, bun.
+- Spice Level: Mild
+- Suggested Pairing: Onion rings
+
+**Grilled Veggie Burger**
+- Description: A plant-based patty made from mixed vegetables and lentils, grilled and served with fresh greens.
+- Ingredients: Mixed vegetables, lentils, breadcrumbs, lettuce, tomato, bun.
+- Spice Level: Mild
+- Serving Size: Individual portion
+- Suggested Pairing: Sweet potato fries
+
+### 3.10 Sandwiches
+
+**Club Sandwich**
+- Description: A triple-layered sandwich with grilled chicken, egg, lettuce, and tomato between toasted bread.
+- Ingredients: Chicken, egg, lettuce, tomato, mayo, toasted bread.
+- Spice Level: Mild
+- Serving Size: Individual portion
+- Suggested Pairing: Fries
+
+**Grilled Cheese and Chicken Sandwich**
+- Description: Toasted bread filled with melted cheese and seasoned grilled chicken strips.
+- Ingredients: Chicken, cheese, butter, bread.
+- Spice Level: Mild
+- Serving Size: Individual portion
+- Suggested Pairing: Tomato soup
+
+### 3.11 Desserts
+
+**Gulab Jamun**
+- Description: Soft milk-based dumplings deep-fried and soaked in fragrant sugar syrup.
+- Ingredients: Milk powder, flour, sugar syrup, cardamom.
+- Spice Level: None
+- Serving Size: 2 pieces per plate
+- Suggested Pairing: Vanilla ice cream
+
+**Kheer**
+- Description: A creamy traditional rice pudding slow-cooked with milk and garnished with pistachios.
+- Ingredients: Rice, milk, sugar, cardamom, pistachios.
+- Spice Level: None
+- Serving Size: Individual bowl
+- Suggested Pairing: Served chilled or warm
+
+**Chocolate Lava Cake**
+- Description: A warm chocolate cake with a molten liquid chocolate center, served with a scoop of ice cream.
+- Ingredients: Dark chocolate, butter, eggs, flour, sugar.
+- Spice Level: None
+- Serving Size: Individual portion
+- Suggested Pairing: Vanilla ice cream
+
+### 3.12 Beverages
+
+**Mint Margarita (Non-Alcoholic)**
+- Description: A refreshing blend of fresh mint, lime juice, and soda served over ice.
+- Ingredients: Mint leaves, lime juice, soda, sugar syrup.
+- Spice Level: None
+- Serving Size: Regular glass
+- Suggested Pairing: Spicy BBQ items
+
+**Traditional Lassi**
+- Description: A thick, chilled yogurt-based drink available in sweet or salted variations.
+- Ingredients: Yogurt, sugar or salt, water, ice.
+- Spice Level: None
+- Serving Size: Regular or large glass
+- Suggested Pairing: Karahi or biryani
+
+**Kashmiri Chai**
+- Description: A rose-tinted pink tea prepared with green tea leaves, milk, and a hint of cardamom.
+- Ingredients: Green tea leaves, milk, baking soda, cardamom, crushed pistachios.
+- Spice Level: None
+- Serving Size: Regular cup
+- Suggested Pairing: Traditional desserts
+
+---
+
+## 4. Signature Dishes
+
+1. **Spice Bazaar Special Mixed Grill** — A generous platter combining seekh kebab, malai boti, mutton chops, and beef tikka, garnished with grilled tomatoes and served with three house-made chutneys. This dish represents the full range of the restaurant's charcoal-grilling expertise on a single plate.
+
+2. **Bazaar-Style Chicken Karahi** — Cooked in small batches using a decades-old family recipe, this karahi is distinguished by its use of hand-crushed tomatoes and a finishing touch of fresh coriander and green chilies added at the very last moment of cooking.
+
+3. **Royal Mutton Handi** — Slow-simmered for over three hours in a sealed clay handi, this dish achieves a depth of flavor that cannot be replicated through faster cooking methods, making it one of the restaurant's most requested items for special occasions.
+
+4. **Signature Chicken Biryani** — Prepared using the traditional dum technique, where marinated chicken and part-cooked rice are layered and sealed to cook together in their own steam, resulting in a distinctly aromatic and evenly flavored biryani.
+
+5. **Charcoal Beef Tikka** — Marinated for a minimum of twelve hours in a proprietary spice blend before being grilled over natural charcoal, giving this dish its signature smoky char and tender interior.
+
+6. **Malai Boti Platter** — A guest favorite among first-time visitors, this creamy, mildly spiced chicken dish is often recommended to guests unfamiliar with the restaurant's spicier offerings.
+
+7. **Spice Bazaar Fusion Tikka Pizza** — A bridge between traditional and contemporary cuisine, combining tandoori-marinated chicken tikka with a wood-fired pizza base, representing the restaurant's willingness to innovate while respecting tradition.
+
+8. **Dal Handi Comfort Bowl** — A vegetarian signature dish beloved for its rich, smoky finish achieved through a traditional tempering technique using charcoal-infused ghee.
+
+9. **Loaded Zinger Burger** — The restaurant's most ordered fast-food item, featuring a double-breaded crispy chicken fillet with a house-special spicy mayo sauce that has become a customer favorite since its introduction.
+
+10. **Chocolate Lava Cake with Saffron Ice Cream** — A distinctive dessert pairing that combines a Western molten chocolate cake with a subtly spiced saffron-infused ice cream, symbolizing the restaurant's blend of global and regional culinary influences.
+
+---
+
+## 5. Restaurant Policies
+
+### 5.1 Reservation Policy
+
+Reservations can be made via phone, website, or in-person up to fourteen days in advance. Table holds are honored for fifteen minutes past the reserved time, after which the table may be reassigned to walk-in guests. Large group reservations of ten or more guests require a confirmation deposit.
+
+### 5.2 Cancellation Policy
+
+Reservations can be cancelled free of charge up to two hours before the scheduled time. Cancellations made within two hours of the reservation, or no-shows, may forfeit any deposit paid for large group bookings. Catering order cancellations are subject to the timelines outlined in Section 7.
+
+### 5.3 Delivery Policy
+
+Delivery is available within a defined radius of the restaurant during all operating hours. Estimated delivery times range from 30 to 60 minutes depending on distance and order volume. Delivery orders below a minimum threshold may incur a small delivery fee, while orders above the threshold qualify for free delivery.
+
+### 5.4 Refund Policy
+
+Refunds are issued in cases of confirmed order errors, quality issues verified by kitchen management, or delivery failures attributable to the restaurant. Refund requests must be submitted within 24 hours of order receipt along with supporting details. Approved refunds are processed within 5–7 business days to the original payment method.
+
+### 5.5 Hygiene Policy
+
+All kitchen staff are required to wear gloves, hairnets, and aprons during food preparation. Surfaces and equipment are sanitized before and after each shift, and raw meat preparation areas are kept physically separate from vegetable and dessert preparation stations to prevent cross-contamination.
+
+### 5.6 Food Safety Standards
+
+Spice Bazaar follows standardized temperature control protocols for storage, cooking, and holding of all perishable items. Meat and poultry are sourced from certified suppliers and undergo quality inspection upon delivery. Cooked food is never held beyond safe serving windows and is discarded if it exceeds designated holding times.
+
+### 5.7 Customer Service Policy
+
+All staff undergo mandatory hospitality training covering courteous communication, order accuracy, and complaint resolution. Guests are encouraged to raise concerns directly with on-floor management, and all complaints are logged and reviewed by senior staff within 24 hours.
+
+---
+
+## 6. Catering Services
+
+### 6.1 Weddings
+
+Spice Bazaar offers full-scale wedding catering packages that include customizable multi-course menus, live cooking stations, and dedicated event coordination staff. Packages can be tailored for guest counts ranging from 50 to over 1,000 attendees.
+
+### 6.2 Birthday Parties
+
+Birthday catering packages include themed dessert stations, customizable cake options, and a curated menu selection suited to both children's and adult celebrations. On-site decoration coordination is available upon request.
+
+### 6.3 Corporate Events
+
+Corporate catering services include boxed meal options for meetings, buffet setups for larger conferences, and dedicated invoicing for business clients. Menus can be adjusted to accommodate dietary restrictions common in professional settings.
+
+### 6.4 Outdoor Catering
+
+Spice Bazaar's outdoor catering division provides mobile grilling stations, allowing live BBQ preparation at off-site venues. This service includes transport of equipment, on-site chefs, and complete setup and breakdown logistics.
+
+### 6.5 Menu Customization
+
+All catering packages allow for menu customization based on guest count, dietary preferences, and budget. A dedicated catering consultant works with clients to finalize menu selections at least seven days prior to the event date.
+
+---
+
+## 7. Frequently Asked Questions
+
+1. **What are Spice Bazaar's opening hours?**
+   Spice Bazaar is open daily from 12:00 PM to 12:00 AM, with extended hours until 1:00 AM on weekends.
+
+2. **Does Spice Bazaar offer home delivery?**
+   Yes, delivery is available throughout operating hours within the defined delivery radius.
+
+3. **Is parking available at the restaurant?**
+   Yes, on-site parking for up to 45 vehicles is available, along with valet service during peak hours.
+
+4. **Does Spice Bazaar accommodate food allergies?**
+   Yes, staff can provide ingredient information for any dish, and the kitchen can modify preparations to avoid common allergens upon request.
+
+5. **Is the food at Spice Bazaar halal?**
+   Yes, all meat served at Spice Bazaar is sourced from certified halal suppliers.
+
+6. **Are vegetarian options available?**
+   Yes, the menu includes a range of vegetarian dishes across biryani, handi, Chinese, Continental, and fast-food sections.
+
+7. **Can I make a reservation online?**
+   Yes, reservations can be made through the restaurant's website or by phone.
+
+8. **What payment methods are accepted?**
+   Cash, debit/credit cards, mobile wallets, and QR-code payments are all accepted.
+
+9. **Can I celebrate a birthday at the restaurant?**
+   Yes, the family hall can be reserved for birthday celebrations, and dessert customization is available.
+
+10. **Does Spice Bazaar host private events?**
+    Yes, the family hall and rooftop section can be booked for private gatherings with advance notice.
+
+11. **Is there a dedicated kids area?**
+    Yes, a supervised kids area with soft-play facilities is located near the family hall.
+
+12. **Is the restaurant wheelchair accessible?**
+    Yes, ramps and an elevator connect all dining areas for accessibility.
+
+13. **Is there a prayer area on-site?**
+    Yes, a dedicated prayer area with separate sections for men and women is available on the ground floor.
+
+14. **Does Spice Bazaar offer Wi-Fi?**
+    Yes, complimentary Wi-Fi is available to all dine-in guests.
+
+15. **How spicy is the food at Spice Bazaar?**
+    Spice levels vary by dish and are indicated on the menu; most dishes can be adjusted upon request.
+
+16. **Can I customize spice levels for my order?**
+    Yes, kitchen staff can adjust spice levels for most dishes based on guest preference.
+
+17. **Does Spice Bazaar offer catering for corporate events?**
+    Yes, corporate catering packages including boxed meals and buffet setups are available.
+
+18. **What is the minimum order value for free delivery?**
+    Orders above the designated threshold qualify for free delivery; smaller orders incur a nominal delivery fee.
+
+19. **How long does delivery typically take?**
+    Delivery times range from 30 to 60 minutes depending on distance and order volume.
+
+20. **Can I cancel a reservation?**
+    Yes, reservations can be cancelled free of charge up to two hours before the scheduled time.
+
+21. **What happens if I am late for my reservation?**
+    Tables are held for fifteen minutes past the reservation time before being reassigned.
+
+22. **Does Spice Bazaar require a deposit for large bookings?**
+    Yes, groups of ten or more require a confirmation deposit.
+
+23. **Can I request a refund for a delivery issue?**
+    Yes, refund requests can be submitted within 24 hours of order receipt.
+
+24. **How are refunds processed?**
+    Approved refunds are processed within 5–7 business days to the original payment method.
+
+25. **Does the restaurant use fresh ingredients daily?**
+    Yes, ingredients are sourced and prepared fresh on a daily basis.
+
+26. **Are the kitchens open for guests to view?**
+    Yes, Spice Bazaar features an open kitchen concept allowing guests to observe food preparation.
+
+27. **What hygiene measures are followed in the kitchen?**
+    Staff wear protective gear, surfaces are regularly sanitized, and raw and cooked food preparation areas are kept separate.
+
+28. **Does Spice Bazaar offer outdoor catering for events?**
+    Yes, mobile grilling stations and full catering logistics are available for off-site events.
+
+29. **Can menus be customized for weddings?**
+    Yes, wedding catering packages are fully customizable based on guest count and preferences.
+
+30. **Is there a rooftop seating option?**
+    Yes, the rooftop outdoor section seats approximately 60 guests.
+
+31. **Does Spice Bazaar offer a family-friendly dining hall?**
+    Yes, a semi-private family hall accommodates up to 40 guests.
+
+32. **What types of cuisine does Spice Bazaar serve?**
+    The menu spans BBQ, karahi, handi, biryani, Chinese, Continental, fast food, pizza, burgers, sandwiches, desserts, and beverages.
+
+33. **Are there gluten-free options available?**
+    Select dishes can be prepared gluten-free upon request; guests should inform staff of dietary needs.
+
+34. **Does Spice Bazaar offer takeaway service?**
+    Yes, takeaway orders can be placed in-person, by phone, or through the website.
+
+35. **Is outdoor seating available year-round?**
+    Yes, with heat lamps in cooler months and canopy coverage during rain.
+
+36. **How can I provide feedback about my visit?**
+    Guests can share feedback directly with on-floor management or through the restaurant's website.
+
+37. **Does Spice Bazaar have a loyalty program?**
+    A loyalty program is currently in development as part of the restaurant's future digital initiatives.
+
+38. **Can large groups be accommodated without advance notice?**
+    Walk-in groups are accommodated based on availability; advance reservations are recommended for parties of ten or more.
+
+39. **Are pets allowed in the dining areas?**
+    Pets are permitted only in designated outdoor seating areas, subject to management discretion.
+
+40. **Does Spice Bazaar offer seasonal menu items?**
+    Yes, select seasonal dishes are introduced periodically based on ingredient availability and customer demand.
+
+41. **How is food quality monitored?**
+    Dedicated quality control staff inspect dishes at multiple stages of preparation before service.
+
+42. **Can I request modifications to signature dishes?**
+    Minor modifications are accommodated where possible, though some signature preparations follow fixed traditional recipes.
+
+---
+
+## 8. Customer Experience
+
+### 8.1 Dining Experience
+
+From the moment guests enter, Spice Bazaar aims to create an immersive marketplace atmosphere through sensory details such as ambient lighting, the aroma of charcoal grilling, and traditional decor. Guests are greeted at the entrance, guided to their seating area based on preference or reservation, and provided with menus that include detailed descriptions of spice levels and ingredients.
+
+### 8.2 Staff Behaviour
+
+All front-of-house staff undergo structured hospitality training emphasizing attentiveness, courtesy, and product knowledge. Servers are trained to make menu recommendations based on guest preferences, including spice tolerance and dietary restrictions, ensuring a personalized dining experience for each table.
+
+### 8.3 Order Process
+
+Orders are taken digitally via handheld devices linked directly to the kitchen display system, minimizing miscommunication and reducing wait times. Guests receive estimated preparation times at the point of ordering, and servers proactively check in during the meal to address any adjustments needed.
+
+### 8.4 Kitchen Workflow
+
+The kitchen operates on a station-based system, with separate teams dedicated to grilling, karahi and handi preparation, biryani, Chinese and Continental cuisine, and desserts. This division of labor allows multiple dish categories to be prepared simultaneously without compromising speed or quality.
+
+### 8.5 Quality Control
+
+Each dish undergoes a final quality check by a designated kitchen supervisor before being sent to the dining area, verifying accuracy, presentation, and adherence to portion standards. Random quality audits are conducted throughout service hours.
+
+### 8.6 Complaint Handling
+
+Any guest complaint is escalated immediately to on-floor management, who are empowered to offer resolutions ranging from dish replacement to complimentary items, depending on the nature of the issue. All complaints are documented and reviewed during weekly management meetings to identify recurring concerns.
+
+---
+
+## 9. Contact Information
+
+- **Address:** 45-C Bazaar Road, Gulshan Block, Multan, Punjab, Pakistan
+- **Phone:** +92-61-4567890
+- **Email:** info@spicebazaar-restaurant.com
+- **Website:** www.spicebazaar-restaurant.com
+- **Social Media:**
+  - Facebook: facebook.com/SpiceBazaarOfficial
+  - Instagram: @spicebazaar.official
+  - TikTok: @spicebazaareats
+
+---
+
+## 10. Future Plans
+
+### 10.1 Expansion Plans
+
+Spice Bazaar plans to open additional branches in major metropolitan areas over the next several years, replicating the original branch's bazaar-themed design and open-kitchen concept while adapting layouts to local venue availability.
+
+### 10.2 Sustainability Initiatives
+
+Future sustainability efforts include transitioning to biodegradable packaging for delivery orders, implementing a food waste reduction program through better inventory forecasting, and sourcing a greater percentage of produce from local, sustainable farms.
+
+### 10.3 Digital Ordering
+
+Spice Bazaar is developing a dedicated mobile application to streamline online ordering, table reservations, and loyalty program integration, reducing reliance on third-party delivery platforms.
+
+### 10.4 Loyalty Program
+
+A points-based loyalty program is in development, allowing regular customers to earn rewards redeemable for discounts, complimentary desserts, and priority reservation access.
+
+### 10.5 Chef Collaborations
+
+Spice Bazaar intends to introduce limited-time menu collaborations with guest chefs specializing in regional and international cuisines, offering customers rotating seasonal specials beyond the core menu.
+
+### 10.6 Community Events
+
+Plans include hosting periodic community events such as cooking demonstrations, charity meal drives, and cultural food festivals, reinforcing Spice Bazaar's commitment to community engagement beyond standard restaurant operations.
+
+---
+
+*End of Document — Spice Bazaar Internal Knowledge Base v1.0*

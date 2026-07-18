@@ -1,0 +1,47 @@
+# Logs and databases
+*.log
+*.sqlite*
+*.db
+**/chroma_db/
+scrape_log.txt
+
+# Node.js / Frontend dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Packaging/Zips and large files in root
+project.zip
+project_submission.dat
+project_submission.zip.bak
